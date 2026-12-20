@@ -5,7 +5,7 @@
   <a href="https://linkedin.com/in/pratyush-patel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-I'm a Forward Deployed Engineer at **Tata**, building backend systems, data pipelines and full-stack products.
+I'm a Forward Deployed Engineer at **Tata Consultancy Services (TCS)**, building backend systems, data pipelines and full-stack products.
 
 - **Previously:** automated healthcare data validation and pipelines at **Asembia**, and built AWS IAM verification tooling at **Stevens Institute of Technology**
 - **Research:** co-authored a paper on generating IAM policies with LLMs, accepted to **NLBSE'25**
