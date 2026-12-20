@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Pratyush Patel, Software Engineer. Backend systems, applied ML, cloud infrastructure.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .flow { stroke-dasharray: 6 10; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+  <rect width="1200" height="320" rx="16" fill="#0e1b2a"/>
+  <text x="64" y="146" font-size="72" font-weight="700" letter-spacing="-2" fill="#f4f7fa">Pratyush Patel</text>
+  <text x="67" y="196" font-size="30" fill="#b9c7d6">Software Engineer</text>
+  <text x="67" y="246" font-size="21" class="mono" fill="#f2b84b">backend systems / applied ML / cloud</text>
+  <g fill="none" stroke-width="3">
+    <path class="flow" d="M960 84 L840 236" stroke="#f2b84b"/>
+    <path class="flow" d="M960 84 L1080 236" stroke="#f2b84b"/>
+    <path d="M840 236 H1080" stroke="#52677d"/>
+  </g>
+  <g fill="#0e1b2a" stroke-width="4">
+    <circle cx="960" cy="84" r="30" stroke="#f2b84b"/>
+    <circle cx="840" cy="236" r="30" stroke="#b9c7d6"/>
+    <circle cx="1080" cy="236" r="30" stroke="#b9c7d6"/>
+  </g>
+  <circle cx="960" cy="84" r="10" fill="#f2b84b"/>
+  <circle cx="840" cy="236" r="10" fill="#b9c7d6"/>
+  <circle cx="1080" cy="236" r="10" fill="#b9c7d6"/>
+</svg>
