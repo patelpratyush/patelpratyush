@@ -1,61 +1,76 @@
-<h1 align="center">Hi 👋, I'm Pratyush Patel</h1>
-<h3 align="center">Software Engineer 🚀</h3>
+<a href="https://patelpratyush.com"><img src="assets/header.svg" width="100%" alt="Pratyush Patel, Software Engineer. Backend systems, applied ML, cloud."></a>
 
----
+<p align="center">
+  <a href="https://patelpratyush.com"><img src="https://img.shields.io/badge/Portfolio-0e1b2a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/pratyush-patel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-## 💫 About Me
-- 🎓 **B.S. Computer Science (2025)** & **M.S. Computer Science (2026)** @ **Stevens Institute of Technology**  
-- 💡 Passionate about **AI-powered SaaS**, **Full-Stack Development**, and **FinTech/ML Systems**  
-- ⚡ Built products like **ResumeSharp, F1 Insight Hub, Portfolio Optimizer** with real users & adoption  
-- 🌱 Currently learning **Cloud Security, Large-Scale ML, and DevOps Pipelines**  
+I build backend systems, data pipelines and full-stack products. I currently work on PHI validation and data pipelines at **Asembia**. Before that, I built AWS IAM verification tooling at **Stevens Institute of Technology**, where I studied computer science (B.S. 2025, M.S. 2026) and co-authored a paper on LLM-based IAM policy synthesis, accepted to **NLBSE'25**.
 
----
+## Featured projects
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pratyush-patel) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://patelpratyush.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patelpratyush)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/Counterseal">Counterseal</a></h3>
+      <p>Signed authority delegation for multi-agent systems. Each handoff can narrow an agent's permissions, and attempts to expand them are rejected and recorded.</p>
+      <p><code>Go</code> <code>Java</code> <code>Next.js</code> <code>PostgreSQL</code> <code>MCP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/faultline">Faultline</a></h3>
+      <p>Fault injection for distributed systems. Breaks etcd and NATS JetStream clusters on purpose, then checks whether the recorded history is linearizable.</p>
+      <p><code>Go</code> <code>Docker</code> <code>etcd</code> <code>NATS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/F1-Insight-Hub">F1 Insight Hub</a></h3>
+      <p>Formula 1 analytics and race prediction, with models trained across 718 races.</p>
+      <p><code>Python</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code></p>
+      <p><a href="https://f1-insight-hub.vercel.app">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/ResumeSharp">ResumeSharp</a></h3>
+      <p>AI resume analysis with ATS insights, targeted rewrites and Stripe subscriptions. Used by 150+ job seekers.</p>
+      <p><code>React</code> <code>FastAPI</code> <code>Supabase</code> <code>OpenAI</code></p>
+      <p><a href="https://resume-sharp.vercel.app">Live site</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/PennyWard">Pennyward</a></h3>
+      <p>Personal finance app for accounts, transactions, budgets and debt payoff planning.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+      <p><a href="https://penny-ward-web.vercel.app">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/patelpratyush/Offerly">Offerly</a></h3>
+      <p>Private job-search workspace that tracks applications, interviews, contacts, documents and offers.</p>
+      <p><code>JavaScript</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
+      <p><a href="https://offerly-nine-delta.vercel.app">Live site</a></p>
+    </td>
+  </tr>
+</table>
 
----
+Also: [AI-Powered Portfolio Optimizer](https://github.com/patelpratyush/AI-Powered-Portfolio-Optimizer), which combines Modern Portfolio Theory with Prophet forecasting.
 
-## 💻 Tech Stack
-**Frontend & Web**  
-![Web Dev](https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind&theme=dark)
+## Tech stack
 
-**Backend & Databases**  
-![Backend](https://skillicons.dev/icons?i=nodejs,flask,fastapi,postgres,mongodb,mysql,firebase&theme=dark)
-
-**Programming Languages**  
-![Langs](https://skillicons.dev/icons?i=python,java,cpp,c,r,ocaml&theme=dark)
-
-**DevOps & Tools**  
-![Tools](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github,vercel,netlify,heroku,postman,figma,vscode,eclipse&theme=dark)
-
----
-
-## 🚀 Featured Projects
-🔹 [**AI-Powered Portfolio Optimizer**](https://github.com/patelpratyush/AI-Powered-Portfolio-Optimizer) – Portfolio analysis using **Modern Portfolio Theory** + **Prophet forecasting** (Python, Flask, React)  
-&nbsp;&nbsp;📈 Forecasted stock returns with **78% accuracy**; helps users balance risk & return  
-
-🔹 [**ResumeSharp**](https://github.com/patelpratyush/ResumeSharp) – LaTeX-powered resume builder with icons, themes & ATS parsing (TypeScript, Stripe billing)  
-&nbsp;&nbsp;⚡ Used by **150+ job seekers**, processed resumes for **5+ recruiters**, with **real Stripe revenue**  
-
-🔹 [**F1 Insight Hub**](https://github.com/patelpratyush/F1-Insight-Hub) – Race prediction models with **0.359 MAE across 718+ races** (TypeScript, ML)  
-&nbsp;&nbsp;🏎️ Delivered **92% prediction accuracy on top drivers**, validated on historical data  
-
----
-
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=patelpratyush&show_icons=true&theme=dark&hide_border=false)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=patelpratyush&theme=dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=patelpratyush&layout=compact&theme=dark&hide_border=false)  
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=patelpratyush&theme=darkhub&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-## ✍️ Quote I Live By
-> "First, solve the problem. Then, write the code." – John Johnson
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,ts,go,java,js,cpp" height="40" alt="Python, TypeScript, Go, Java, JavaScript, C++"></td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,next,tailwind,nodejs,fastapi,flask" height="40" alt="React, Next.js, Tailwind CSS, Node.js, FastAPI, Flask"></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,supabase,prisma" height="40" alt="PostgreSQL, Redis, MongoDB, Supabase, Prisma"></td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,githubactions" height="40" alt="AWS, Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions"></td>
+  </tr>
+</table>
