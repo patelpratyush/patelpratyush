@@ -1,11 +1,15 @@
-<a href="https://patelpratyush.com"><img src="assets/header.svg" width="100%" alt="Pratyush Patel, Software Engineer. Backend systems, applied ML, cloud."></a>
+<a href="https://patelpratyush.com"><img src="assets/header.svg" width="100%" alt="Pratyush Patel, Forward Deployed Engineer. Backend systems, applied ML, cloud."></a>
 
 <p align="center">
   <a href="https://patelpratyush.com"><img src="https://img.shields.io/badge/Portfolio-0e1b2a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/pratyush-patel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-I build backend systems, data pipelines and full-stack products. I currently work on PHI validation and data pipelines at **Asembia**. Before that, I built AWS IAM verification tooling at **Stevens Institute of Technology**, where I studied computer science (B.S. 2025, M.S. 2026) and co-authored a paper on LLM-based IAM policy synthesis, accepted to **NLBSE'25**.
+I'm a Forward Deployed Engineer at **Tata**, building backend systems, data pipelines and full-stack products.
+
+- **Previously:** automated healthcare data validation and pipelines at **Asembia**, and built AWS IAM verification tooling at **Stevens Institute of Technology**
+- **Research:** co-authored a paper on generating IAM policies with LLMs, accepted to **NLBSE'25**
+- **Education:** B.S. (2025) and M.S. (2026) in Computer Science, Stevens
 
 ## Featured projects
 
